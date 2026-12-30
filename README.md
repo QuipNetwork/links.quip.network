@@ -10,7 +10,7 @@ Open issues and pull requests on GitHub, at
 <https://github.com/QuipNetwork/links.quip.network>. That repository is the
 source for the site.
 
-The copy at <https://gitlab.com/quip.network/links.quip.network> is a
+The copy at <https://github.com/QuipNetwork/links.quip.network> is a
 read-only mirror. A sync job copies every branch from GitHub to the mirror
 and replaces any change made there. Issues and merge requests on the mirror
 are off.
